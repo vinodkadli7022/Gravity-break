@@ -638,3 +638,21 @@ kbd {
 #hint.ready {
   background: #fc5009;
 }
+.credit {
+  position: absolute;
+  right: var(--edge);
+  bottom: 6.8%;
+  padding: 10px 16px;
+  background: #111927f2;
+  border-left: 3px solid var(--orange);
+  color: white;
+  border-radius: 4px;
+  text-decoration: none;
+  font-size: clamp(14px, 1vw, 20px);
+}
+.credit span { margin-left: 8px; color: #ff8d51 }
+.credit:hover { background: #111927; text-decoration: underline }
+@media (orientation: portrait) {
+  .credit { bottom: max(0.4%, env(safe-area-inset-bottom)); background: transparent; border: 0; padding: 3px 0; font-size: 13px; color: var(--ink) }
+  .credit:hover { background: white }
+}
